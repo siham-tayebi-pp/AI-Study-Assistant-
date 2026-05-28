@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "853140741007",
+    "project_id": "ai-study-assistant-82cbd",
+    "storage_bucket": "ai-study-assistant-82cbd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:853140741007:android:b28493537a9c71a89409fa",
+        "android_client_info": {
+          "package_name": "com.example.ai_study_assistant"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "853140741007-jdlg9p9oc8v3a4gvludd9j9vh4pp4nm1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.ai_study_assistant",
+            "certificate_hash": "9eddf50b5228ebef95756f50b974edbe8f857c22"
+          }
+        },
+        {
+          "client_id": "853140741007-ik4hotmelcd9kh9rl4c9bp9vvb1ut6pk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDt4NjHDrsy-hyPCTv6z9pBHG357dI4F48"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "853140741007-ik4hotmelcd9kh9rl4c9bp9vvb1ut6pk.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "853140741007-oc6dnnkaftjtsk06bf5mlnm9s69jummd.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.aiStudyAssistant"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
